@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinematic Literary Exhibition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Navigation / Novel Selector -->
+    <nav class="novel-nav glass fade-up visible">
+        <button class="nav-btn active" data-target="alittlelife">A Little Life</button>
+        <button class="nav-btn" data-target="waspfactory">The Wasp Factory</button>
+        <button class="nav-btn" data-target="thetrial">The Trial</button>
+    </nav>
+
+    <div id="app-container" class="fade-transition">
+        <!-- 1. Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg" id="ui-hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-text fade-up">
+                    <h2 class="author-name" id="ui-author-name"></h2>
+                    <h1 class="book-title" id="ui-book-title"></h1>
+                    <p class="tagline" id="ui-tagline"></p>
+                    <a href="#" class="buy-btn mt-4">Buy Book</a>
+                </div>
+                <div class="hero-image fade-up delay-1">
+                    <img id="ui-cover" src="" alt="Book Cover">
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Discover</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- 2. About The Novel -->
+        <section class="about section-padding" id="about">
+            <div class="container">
+                <div class="two-column">
+                    <div class="col left-col fade-up">
+                        <h2 class="section-title">The Story</h2>
+                    </div>
+                    <div class="col right-col fade-up delay-1" id="ui-about-text">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Main Characters -->
+        <section class="characters section-padding" id="characters">
+            <div class="container">
+                <h2 class="section-title text-center fade-up">Key Figures</h2>
+                <div class="character-grid" id="ui-characters">
+                    <!-- Dynamic chars -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Themes & Symbolism -->
+        <section class="themes section-padding" id="themes">
+            <div class="theme-bg" id="ui-theme-bg"></div>
+            <div class="container">
+                <h2 class="section-title fade-up">Themes & Symbolism</h2>
+                <div class="theme-list" id="ui-themes">
+                    <!-- Dynamic themes -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Memorable Quotes -->
+        <section class="quotes section-padding" id="quotes">
+            <div class="quote-slider fade-up">
+                <blockquote class="quote active">
+                    <p id="ui-quote"></p>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- 8. Author Section -->
+        <section class="author section-padding" id="author">
+            <div class="container">
+                <div class="two-column">
+                    <div class="col author-img-col fade-up">
+                        <img id="ui-author-img" src="" alt="Author" class="author-photo">
+                    </div>
+                    <div class="col author-info fade-up delay-1" id="ui-author-bio">
+                        <!-- Dynamic Bio -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Final Emotional Section -->
+        <section class="final-section" id="final">
+            <div class="final-bg" id="ui-final-bg"></div>
+            <div class="final-overlay"></div>
+            <div class="final-content fade-up">
+                <h2 id="ui-final-title"></h2>
+                <p id="ui-final-subtitle">Discover the beauty in the darkness.</p>
+            </div>
+        </section>
+        
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
